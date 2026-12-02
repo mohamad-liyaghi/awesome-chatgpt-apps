@@ -2,7 +2,7 @@
 
 > Third-party integrations that run inside ChatGPT via OpenAI's Apps SDK.
 
-**Last updated:** July 2, 2026 | **Total apps:** 1,624 | **Connectors:** 14 | **Categories:** 44
+**Last updated:** July 2, 2026 | **Total apps:** 1,625 | **Connectors:** 14 | **Categories:** 44
 
 ChatGPT apps are verified integrations built on OpenAI's [Apps SDK](https://platform.openai.com/docs/apps-sdk) — an MCP-based protocol that lets developers extend ChatGPT with real-time access to external tools, data, and services. Apps work in chat as inline tools with custom UI, with discovery surfaced in chatgpt.com/apps.
 
@@ -1836,6 +1836,7 @@ OpenAI Connectors are first-party data integrations that let ChatGPT access serv
 - [VideoZero](https://chatgpt.com/apps/videozero) - Generate narrated 2D explainer videos. *Use case: Generate narrated 2D videos.*
 - [Visla Video Maker](https://chatgpt.com/apps/visla-video-maker) - Narrated video generator. *Use case: Generate narrated videos from a brief or script.*
 - [Wistia](https://chatgpt.com/apps/wistia/asdk_app_69bbf84283c88191a617487b95f3a895) - Manage video hosting and content. *Use case: Organize and manage your hosted video library.*
+- [Zebracat](https://chatgpt.com/plugins/plugin_asdk_app_6b0861a8721c8191b8894f489ac1f6a7) - AI video generator and scheduler. *Use case: Turn a prompt, script, product photo or blog post into a finished short video with voiceover and captions, then schedule it to TikTok, Reels or Shorts.*
 
 ## Voice and Speech
 
